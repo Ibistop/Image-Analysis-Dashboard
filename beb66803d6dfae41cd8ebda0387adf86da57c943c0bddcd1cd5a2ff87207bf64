@@ -1,0 +1,5 @@
+# OpenGradient API Configuration
+OPENGRADIENT_API_KEY=your_api_key_here
+
+# Optional: Model selection
+OPENGRADIENT_MODEL=gpt-4-vision
